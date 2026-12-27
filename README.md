@@ -150,20 +150,4 @@ Some insights obtained from the dataset:
 
 ---
 
-## 👨‍💻 Author
 
-
-## 👨‍💻 Author
-
-**Hari Krishna**
-
-Passionate about **Machine Learning, Artificial Intelligence, and Data Science**.
-
-GitHub:
-https://github.com/harikrishhh07
-
----
-
-## 📜 License
-
-This project is open-source and available under the **MIT License**.
