@@ -140,14 +140,3 @@ Some insights obtained from the dataset:
 
 ---
 
-## 🎯 Future Improvements
-
-* Add more machine learning models
-* Perform hyperparameter tuning
-* Build a web application for live predictions
-* Deploy the model using **Flask or Streamlit**
-* Improve feature engineering
-
----
-
-
